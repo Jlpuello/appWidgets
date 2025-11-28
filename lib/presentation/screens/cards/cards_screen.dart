@@ -6,12 +6,22 @@ class CardsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Cards Screen'),
-      ),
+      appBar: AppBar(title: const Text('Cards Screen')),
       body: const Center(
-        child: Text('Cards Screen Content'),
-      )
+        child: Column(
+          children: [
+            Text('Cards Screen Content'),
+            SizedBox(height: 20),
+            Card(
+              color: Colors.amber,
+              child: Padding(
+                padding: EdgeInsets.all(16.0),
+                child: Text('This is a card widget'),
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }
